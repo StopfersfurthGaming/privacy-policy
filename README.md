@@ -2,7 +2,7 @@
 
 ## Deutsch
 
-Gültig ab: **22. Dezember 2026**
+Gültig ab: **23. Dezember 2026**
 
 ### 1. Verantwortlicher und Kontakt
 
@@ -26,7 +26,8 @@ Ist auf deinem Gerät die Google-Sicherung eingeschaltet, sichert Android die Sp
 Infinity-Rekorde automatisch in deinem Google-Konto und stellt sie bei einer Neuinstallation
 oder auf einem neuen Gerät wieder her. Einstellungen und Werbedaten wie die Altersgruppe
 sind davon ausgenommen. Wir haben keinen Zugriff auf diese Sicherung. Du kannst sie in den
-Android-Einstellungen abschalten oder löschen.
+Android-Einstellungen abschalten oder löschen. Erfolge bei Google Play Games sind davon
+getrennt und in Abschnitt 4 beschrieben.
 
 Auf deinen Wunsch kann das Spiel Fortschritt und Fortsetzen-Sicherungspunkte in
 eine Datei exportieren und auf einem anderen Gerät wieder importieren. Den
@@ -58,7 +59,37 @@ auch offline. Eine erfolgreiche neue Kaufabfrage aktualisiert diesen Cache, beis
 nach einer Erstattung. Die Wiederherstellung von Paketfreischaltungen ersetzt keine
 Sicherung deines Spielfortschritts.
 
-### 4. Werbung und beteiligte Dienste
+### 4. Google Play Games und Erfolge
+
+Dieser Abschnitt gilt für Android-Versionen des Spiels, in denen Google Play Games enthalten
+ist. Ältere Versionen nutzen den Dienst nicht.
+
+Mit den Play Games-Diensten von Google können abgeschlossene Quests als Erfolge in deinem
+Play-Games-Profil erscheinen. Beim Start des Spiels versucht Google, dich automatisch mit
+deinem Play-Games-Profil anzumelden. Hast du noch keines, kann Google dir anbieten, eines
+anzulegen. Das kannst du ablehnen. Das Spiel ist auch ohne Anmeldung vollständig spielbar.
+
+Bist du angemeldet, fragt das Spiel deine bereits freigeschalteten Erfolge ab und meldet
+Google abgeschlossene Quests des geladenen Spielstands, zu denen es einen Erfolg gibt. Das
+schließt Quests ein, die du schon früher abgeschlossen hast. Spielstanddateien und deinen im
+Spiel gewählten Namen übermittelt das Spiel dabei nicht. Google stellt angemeldeten Spielen
+deine Spieleridentität (Spielername und Avatar) bereit. Unser Spiel liest sie nicht aus und
+speichert sie nicht.
+
+Google verarbeitet dabei deine Spieleridentität, deine Erfolge und Angaben zu deiner
+Spielaktivität. Das Play-Games-SDK erhebt außerdem automatisch Analyse- und Diagnosedaten,
+mit denen Google die Stabilität verbessert und seine Produkte weiterentwickelt. Laut Google
+werden die Daten verschlüsselt übertragen. Google kann uns zusammengefasste Statistiken zur
+Nutzung der Erfolge bereitstellen.
+
+Wer dein Profil und deine Spielaktivität sehen kann, legst du in den Einstellungen deines
+Play-Games-Profils fest. Dort wählst du auch das Konto für die automatische Anmeldung. Du
+kannst die Daten zu einzelnen Spielen oder dein ganzes Profil bei Google löschen:
+
+- Einstellungen: https://support.google.com/googleplay/answer/3129346
+- Löschen: https://support.google.com/googleplay/answer/9130646
+
+### 5. Werbung und beteiligte Dienste
 
 Das Spiel bindet Google AdMob zur Anzeige von Vollbildwerbung an Rundenenden ein.
 Google und die im Einwilligungsdialog ausgewiesenen beteiligten Werbepartner können
@@ -89,7 +120,7 @@ die oben beschriebene Messung und Diagnose innerhalb der verwendeten Google-SDKs
 nicht aus. Maßgeblich sind die tatsächlich angezeigten Partner- und Zwecklisten im
 Einwilligungsdialog und die Hinweise der verwendeten Google-Dienste.
 
-### 5. Altersgruppen
+### 6. Altersgruppen
 
 Das Spiel richtet sich laut Zielgruppeneinstellung an Personen ab 13 Jahren.
 Vor der ersten notwendigen Werbeanfrage wird die Altersgruppe einmalig abgefragt:
@@ -106,7 +137,10 @@ Auch nicht personalisierte Anzeigen können Daten für Auslieferung, Messung ode
 Betrugsabwehr verwenden. Die Altersbehandlung ersetzt nicht sämtliche erforderlichen
 Datenschutzeinstellungen.
 
-### 6. Einwilligung und Einstellungen
+Die Altersauswahl steuert nur die Werbung. Ob Google Play Games genutzt werden kann, hängt
+vom Google-Konto und dessen Einstellungen ab.
+
+### 7. Einwilligung und Einstellungen
 
 Wo erforderlich, holt das Spiel vor entsprechenden Anzeigenanfragen eine
 Einwilligungsentscheidung über den Google-Dialog ein. Du kannst die dort angebotenen
@@ -119,7 +153,7 @@ Die Rechtmäßigkeit bereits erfolgter Verarbeitung bleibt davon unberührt.
 Zusätzlich kannst du in Android die verfügbaren Einstellungen zur Werbe-ID nutzen.
 „Optionen → Datenschutzerklärung“ führt zu dieser Erklärung.
 
-### 7. Zwecke und Rechtsgrundlagen im EWR
+### 8. Zwecke und Rechtsgrundlagen im EWR
 
 Soweit die DSGVO anwendbar ist, erfolgt die Bereitstellung des Spiels und gekaufter
 Funktionen auf Grundlage von Art. 6 Abs. 1 lit. b DSGVO. Soweit eine Einwilligung
@@ -128,10 +162,12 @@ bilden diese Einwilligung und die einschlägigen Vorschriften für den Zugriff a
 Endgeräte die Grundlage. Notwendige Verarbeitung zur technischen Absicherung,
 Betrugsabwehr oder Bearbeitung allgemeiner Supportanfragen kann auf Art. 6 Abs. 1
 lit. f DSGVO beruhen; das Interesse ist ein funktionsfähiges und sicheres Angebot.
+Die Anbindung von Google Play Games beruht ebenfalls auf Art. 6 Abs. 1 lit. f DSGVO; das
+Interesse ist, Erfolge im Google-Profil anzubieten. Du kannst dem widersprechen.
 Gesetzliche Pflichten können eine Verarbeitung nach Art. 6 Abs. 1 lit. c DSGVO
 erfordern. Eine Einwilligung wird nicht durch diese Erklärung ersetzt.
 
-### 8. Empfänger, Hosting und internationale Verarbeitung
+### 9. Empfänger, Hosting und internationale Verarbeitung
 
 Google-Dienste verarbeiten Daten nach den für sie geltenden Bedingungen und
 Datenschutzhinweisen. Für Nutzer im EWR nennt Google in seiner Datenschutzerklärung
@@ -154,7 +190,7 @@ Im Hauptmenü kannst du Links zu unseren Seiten bei Instagram, YouTube, X und Fa
 Erst wenn du einen Link antippst, öffnet sich die jeweilige App oder Webseite. Dort gelten
 die Datenschutzhinweise des Anbieters.
 
-### 9. Speicherdauer, Löschung und Sicherheit
+### 10. Speicherdauer, Löschung und Sicherheit
 
 Lokale App-Daten bleiben gespeichert, bis sie durch Spielaktionen, Zurücksetzen,
 Löschen der App-Daten oder Deinstallation entfernt werden. Einwilligungsdaten werden
@@ -166,6 +202,9 @@ Ist die Google-Sicherung eingeschaltet, kann nach einer Deinstallation eine Kopi
 Spielstände und Infinity-Rekorde in deinem Google-Konto verbleiben und bei einer erneuten
 Installation zurückkommen. Diese Kopie löschst du in den Sicherungseinstellungen deines
 Google-Kontos oder Geräts. Selbst exportierte Dateien musst du ebenfalls selbst löschen.
+
+Erfolge bei Google Play Games bleiben nach einer Deinstallation oder dem Löschen der App-Daten
+bei Google gespeichert. Wie du sie löschst, steht in Abschnitt 4.
 
 Wenn du uns per E-Mail kontaktierst, verarbeiten wir deine Nachricht, Absenderadresse
 und freiwillig mitgeteilte Informationen nur, um dir zu antworten. Unser Postfach liegt bei
@@ -179,7 +218,7 @@ normalerweise keinen Zugriff haben. Wir betreiben keinen eigenen Spielserver, au
 Spielerdaten gespeichert werden. Exportierte Dateien schützt du selbst durch die Wahl
 des Speicherorts. Einen vollständigen Schutz kann kein technisches System garantieren.
 
-### 10. Deine Rechte und Kontakt
+### 11. Deine Rechte und Kontakt
 
 Soweit die gesetzlichen Voraussetzungen vorliegen, hast du Rechte auf Auskunft,
 Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit und Widerspruch sowie
@@ -189,7 +228,7 @@ du an **stopfersfurthgaming@gmail.com** richten. Für bestimmte direkt von Googl
 verarbeitete Daten kannst du zusätzlich die von Google bereitgestellten Werkzeuge
 und Kontaktmöglichkeiten nutzen.
 
-### 11. Weitere Informationen
+### 12. Weitere Informationen
 
 - Google: https://policies.google.com/privacy
 - Google-Werbetechnologien: https://policies.google.com/technologies/ads
@@ -203,7 +242,7 @@ wird diese Erklärung entsprechend aktualisiert und mit einem neuen Stand verseh
 
 ## English
 
-Effective date: **22 December 2026**
+Effective date: **23 December 2026**
 
 ### 1. Controller and contact
 
@@ -226,7 +265,8 @@ your device, Android automatically backs up saved games (including player name,
 statistics and last known premium unlocks) and Infinity records to your Google account
 and restores them after a reinstall or on a new device. Settings and advertising data
 such as the age group are excluded. We have no access to this backup. You can turn it
-off or delete it in the Android settings.
+off or delete it in the Android settings. Achievements in Google Play Games are separate and
+described in section 4.
 
 At your request, the game can export progress and resume checkpoints to a file
 and import them on another device. You choose the storage location. Older Android
@@ -254,7 +294,35 @@ on other devices using the purchasing Google Play account. A local cache support
 offline use of previously known entitlements and is refreshed by successful purchase
 queries, for example after a refund. Restoring packs does not restore game progress.
 
-### 4. Advertising and consent services
+### 4. Google Play Games and achievements
+
+This section applies to Android versions of the game that include Google Play Games. Earlier
+versions do not use the service.
+
+Google Play Games Services can show completed quests as achievements in your Play Games
+profile. When the game starts, Google attempts to sign you in automatically with your Play
+Games profile. If you do not have one, Google may offer to create it. You can decline. The
+game is fully playable without signing in.
+
+If you are signed in, the game retrieves the achievements you have already unlocked and
+reports to Google completed quests in the loaded save that have a matching achievement. This
+includes quests you completed earlier. The game does not send your save files or the player
+name you chose in the game. Google makes your gamer identity (gamer name and avatar) available
+to games you are signed in to. Our game does not read or store it.
+
+Google processes your gamer identity, your achievements and information about your game
+activity. The Play Games SDK also automatically collects analytics and diagnostics data that
+Google uses to improve stability and its products. Google states that the data is encrypted in
+transit. Google may provide us with aggregated statistics on the use of achievements.
+
+You decide in your Play Games profile settings who can see your profile and game activity. You
+also choose the account for automatic sign-in there. You can delete data for individual games
+or your entire profile with Google:
+
+- Settings: https://support.google.com/googleplay/answer/3129346
+- Deletion: https://support.google.com/googleplay/answer/9130646
+
+### 5. Advertising and consent services
 
 The game integrates Google AdMob for fullscreen advertisements at round endings.
 Depending on settings, consent and age treatment, Google and the advertising partners
@@ -280,7 +348,7 @@ Crashlytics or additional mediation-network SDKs. The Google SDKs themselves may
 still perform the measurement and diagnostics described above. Consult the partner
 and purpose lists shown in the consent interface and the applicable Google notices.
 
-### 5. Age groups
+### 6. Age groups
 
 The declared target audience is age 13 and older. Before a necessary first ad request,
 the app asks once for an age group: under 13, 13–15, 16–17, or 18 and older. No date
@@ -294,7 +362,10 @@ applicable consent decisions apply. Non-personalized ads may still process data 
 delivery, measurement or fraud prevention; age settings do not replace every
 required privacy choice.
 
-### 6. Your choices
+The age selection only controls advertising. Whether Google Play Games can be used depends on
+the Google account and its settings.
+
+### 7. Your choices
 
 Where required, the app requests a privacy decision through Google's form before
 the relevant ad requests. You can revisit the available choices in Options → Privacy
@@ -304,16 +375,18 @@ for future processing. This does not affect the lawfulness of processing already
 carried out. You can also use Android's advertising-ID controls. Options → Privacy
 policy opens this notice.
 
-### 7. Legal bases in the EEA
+### 8. Legal bases in the EEA
 
 Where the GDPR applies, providing the game and purchased functions relies on
 Article 6(1)(b). Where consent is needed for ad personalization or access to a device,
 the applicable consent and device-access rules form the basis. Necessary security,
 fraud-prevention or general support processing may rely on Article 6(1)(f), with
-the interest of operating a functional and secure service. Legal obligations may
+the interest of operating a functional and secure service. The Google Play Games integration
+also relies on Article 6(1)(f), with the interest of offering achievements in the Google
+profile. You may object to this. Legal obligations may
 require processing under Article 6(1)(c). This notice does not substitute for consent.
 
-### 8. Recipients, hosting and international processing
+### 9. Recipients, hosting and international processing
 
 Google processes information under its applicable service and privacy terms.
 Google's privacy policy identifies the responsible Google entity for EEA users.
@@ -332,7 +405,7 @@ The main menu offers links to our pages on Instagram, YouTube, X and Facebook. T
 respective app or website opens only when you tap a link; that provider's privacy notice
 then applies.
 
-### 9. Retention, deletion and security
+### 10. Retention, deletion and security
 
 Local app data remains until changed through game actions, resetting, clearing app
 data or uninstalling. Consent information is managed by the relevant SDK. Google
@@ -344,6 +417,9 @@ your Google account after you uninstall the game and may return when you reinsta
 can delete this copy in the backup settings of your Google account or device. Files you
 exported yourself must also be deleted by you.
 
+Achievements in Google Play Games remain stored by Google after you uninstall the game or clear
+its app data. Section 4 explains how to delete them.
+
 If you contact us by email, we process your message, sender address and information
 you voluntarily provide only to reply to you. Our mailbox is hosted by Google (Gmail). We do
 not archive these emails and delete them promptly once your request has been resolved. We
@@ -354,7 +430,7 @@ Saved games and settings are kept in protected app storage that other apps norma
 access. We do not operate a game server that stores player data. You are responsible for
 where you keep exported files. No technical system can guarantee complete security.
 
-### 10. Rights and contact
+### 11. Rights and contact
 
 Subject to applicable requirements, you may have rights to access, rectification,
 erasure, restriction, portability and objection, and to withdraw consent. You can
@@ -362,7 +438,7 @@ lodge a complaint with a competent data protection authority. Contact us about o
 processing at **stopfersfurthgaming@gmail.com**. For data processed directly by Google,
 Google also provides privacy tools and contact options.
 
-### 11. Further information
+### 12. Further information
 
 - Google: https://policies.google.com/privacy
 - Advertising technologies: https://policies.google.com/technologies/ads
