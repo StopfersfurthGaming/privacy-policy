@@ -1,14 +1,26 @@
 # Datenschutzerklärung / Privacy policy – Crypto Bitcoin TD
 
+## Impressum / Legal notice
+
+Angaben gemäß § 5 DDG / Information pursuant to section 5 DDG (Germany):
+
+Sven Groß
+<br>Stopfersfurth Gaming
+<br>Uferweg 43
+<br>95100 Selb
+<br>Deutschland / Germany
+
+E-Mail / Email: **stopfersfurthgaming@gmail.com**
+
 ## Deutsch
 
-Gültig ab: **23. Dezember 2026**
+Gültig ab: **25. Dezember 2026**
 
 ### 1. Verantwortlicher und Kontakt
 
 Verantwortlich: **Sven Groß**,
 auftretend unter der Geschäftsbezeichnung **Stopfersfurth Gaming**.
-Ort: **95100 Selb, Deutschland**.
+Anschrift: **Uferweg 43, 95100 Selb, Deutschland**.
 E-Mail: **stopfersfurthgaming@gmail.com**.
 
 Diese Erklärung beschreibt die Datenverarbeitung im Android-Spiel Crypto Bitcoin TD
@@ -242,13 +254,13 @@ wird diese Erklärung entsprechend aktualisiert und mit einem neuen Stand verseh
 
 ## English
 
-Effective date: **23 December 2026**
+Effective date: **25 December 2026**
 
 ### 1. Controller and contact
 
 Controller: **Sven Groß**,
 trading as **Stopfersfurth Gaming**.
-Location: **95100 Selb, Germany**.
+Address: **Uferweg 43, 95100 Selb, Germany**.
 Email: **stopfersfurthgaming@gmail.com**.
 
 This notice describes data processing in the Android game Crypto Bitcoin TD and
